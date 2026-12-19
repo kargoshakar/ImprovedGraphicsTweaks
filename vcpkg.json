@@ -1,0 +1,11 @@
+{
+  "name": "improvedgraphicstweaks",
+  "version-string": "1.0",
+  "builtin-baseline": "917f48f6072e71d304f7981767038c4ee08c65d9",
+  "dependencies": [
+    {
+      "name": "minhook",
+      "version>=": "1.3.4"
+    }
+  ]
+}
